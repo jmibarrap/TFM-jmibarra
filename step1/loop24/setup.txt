@@ -1,0 +1,9 @@
+loop24 setup: evaluator 20 constants ['pi', 'pi2', 'e', 'e2', 'ln2', 'ln3', 'gamma', 'catalan', 'zeta3', 'gauss', 'lemn', 'asinh1', 'exp(pi/2)', 'cot1', 'besselI1I0_2', 'besselK1K0_half', 'Lchi3', 'pi_sqrt3', 'ln2_sq', 'log1sqrt2_sqrt2']; bound 1e8; value 60 digits, lattice 1e56 at 65 dps, residual 1e-50
+  space24 miss class 1 [ln3]: recovered True [('ln3', (316929, -385268, 4437006, -3099992))]
+  space24 miss class 2 [ln3]: recovered True [('ln3', (152163, -212572, 1825956, -584784))]
+  space24 miss class 19 [pi^2]: recovered False []
+  space24 miss class 35 [pi^2]: recovered True [('pi2', (4725, 139264, -50400, -1540096))]
+  recognised (all 93, labelled constant confirmed): 84; not recognised by label: {'pi^2': 1, 'pi^2 & L(chi_-3,2)': 7, 'ln2 & ln3': 1}
+  cost: value (60 digits) 0.0005 s on the 93; relation step (20 constants, bound 1e8) 0.0009 s per candidate without relation (1,000 pseudo-random reals; relations 0); total about 0.0014 CPU-s
+  stage1 (development tail rule): members 61; recognised 54 (hidden across 5 folds, sizes [11, 11, 11, 11, 10]); unrecognised members always in training 7 {'pi^2 & L(chi_-3,2)': 7}
+  stage2 (U+ tail rule): members 87; recognised 78 (hidden across 5 folds, sizes [16, 16, 16, 15, 15]); unrecognised members always in training 9 {'pi^2': 1, 'pi^2 & L(chi_-3,2)': 7, 'ln2 & ln3': 1}
